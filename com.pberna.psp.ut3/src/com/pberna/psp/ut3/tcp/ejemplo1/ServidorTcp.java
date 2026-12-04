@@ -55,7 +55,7 @@ public class ServidorTcp {
 			PrintWriter streamMandaServidor) {		
 		
 		try {
-			while(true) {
+			while(true) {				
 				//leemos un texto en minúsculas
 				String textoMinusculas = streamDesdeCliente.readLine();
 				
