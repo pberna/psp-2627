@@ -5,6 +5,8 @@ import java.net.ServerSocket;
 import java.net.Socket;
 
 public class ServidorTcp extends Thread {
+	
+	private static final int PUERTO_TCP = 8888;
 
 	private GestorJuego gestorJuego;
 
@@ -15,7 +17,7 @@ public class ServidorTcp extends Thread {
 	@Override
 	public void run() {
 		// esperamos peticiones tcp en el puerto 8888
-		try (ServerSocket servidor = new ServerSocket(8888);) {
+		try (ServerSocket servidor = new ServerSocket(PUERTO_TCP);) {
 
 			while (true) {
 				System.out.println("Esperando conexiones al servidor de 3 en raya");
